@@ -53,7 +53,7 @@ permalink: /voltrix-tick-decoder-lite/
 ## Unified Control Panel
 
 <div style="margin: 18px 0 28px; background: rgba(15,23,42,0.65); border: 1px solid rgba(56,189,248,0.28); border-radius: 10px; padding: 14px;">
-  <img src="/assets/images/voltrix-unified-panel.png" alt="Voltrix Systems Unified Tick Decoder Suite Control Panel running Zerodha Kite on port 5057 and Delta Exchange on port 5058" style="width: 100%; border-radius: 6px; display: block; border: 1px solid #1e2d47;" />
+  <img src="/assets/voltrix-unified-panel.png" alt="Voltrix Systems Unified Tick Decoder Suite Control Panel running Zerodha Kite on port 5057 and Delta Exchange on port 5058" style="width: 100%; border-radius: 6px; display: block; border: 1px solid #1e2d47;" />
   <p style="font-size: 12.5px; color: #94a3b8; margin: 10px 2px 2px; font-family: monospace;">
     One-click PyQt6 launcher managing isolated PIDs, dedicated log tabs, automatic session resume, and a shared local <code>recordings/</code> directory for both Zerodha Kite (<code>5057</code>) and Delta Exchange India (<code>5058</code>).
   </p>
@@ -131,7 +131,7 @@ permalink: /voltrix-tick-decoder-lite/
     <div style="color: #38bdf8; font-family: monospace; font-weight: bold; font-size: 13px; margin-bottom: 10px;">
       ZERODHA KITE TERMINAL (PORT 5057)
     </div>
-    <img src="/assets/images/voltrix-kite-ui.jpg" alt="Voltrix Tick Decoder Lite Zerodha Kite Web UI showing CVD Matrix, Price vs CVD Overlay, Tradester Pro, and Straddle Desk Analytics" style="width: 100%; border-radius: 6px; display: block; border: 1px solid #1e2d47;" />
+    <img src="/assets/voltrix-kite-ui.jpg" alt="Voltrix Tick Decoder Lite Zerodha Kite Web UI showing CVD Matrix, Price vs CVD Overlay, Tradester Pro, and Straddle Desk Analytics" style="width: 100%; border-radius: 6px; display: block; border: 1px solid #1e2d47;" />
     <p style="font-size: 12px; color: #94a3b8; margin: 10px 2px 0; line-height: 1.5;">
       Tracks <code>NIFTY</code>, <code>SENSEX</code>, <code>CRUDEOIL</code>, and <code>NATURALGAS</code> with synchronized pair IV, SQLite replay, multi-recorder Admin drawer, Enctoken health monitor, and Mon–Fri Auto-TOTP bot.
     </p>
@@ -141,7 +141,7 @@ permalink: /voltrix-tick-decoder-lite/
     <div style="color: #fbbf24; font-family: monospace; font-weight: bold; font-size: 13px; margin-bottom: 10px;">
       DELTA EXCHANGE INDIA TERMINAL (PORT 5058)
     </div>
-    <img src="/assets/images/voltrix-delta-ui.jpg" alt="Voltrix Tick Decoder Lite Delta Exchange India Web UI showing BTC 47000 live CVD Intelligence, Tradester Pro, and Straddle Desk Analytics" style="width: 100%; border-radius: 6px; display: block; border: 1px solid #1e2d47;" />
+    <img src="/assets/voltrix-delta-ui.jpg" alt="Voltrix Tick Decoder Lite Delta Exchange India Web UI showing BTC 47000 live CVD Intelligence, Tradester Pro, and Straddle Desk Analytics" style="width: 100%; border-radius: 6px; display: block; border: 1px solid #1e2d47;" />
     <p style="font-size: 12px; color: #94a3b8; margin: 10px 2px 0; line-height: 1.5;">
       Streams live public <code>BTC</code> and <code>ETH</code> perpetuals and daily 12:00 UTC options with zero API keys required, exact taker-aggressor CVD, multi-strike recording, and auto-resume support.
     </p>
