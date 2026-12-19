@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Voltrix Tick Decoder Lite — Unified Suite
+title: Voltrix Tick Decoder Lite - Unified Suite
 permalink: /voltrix-tick-decoder-lite/
 ---
 
