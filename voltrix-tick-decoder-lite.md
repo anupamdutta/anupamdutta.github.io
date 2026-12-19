@@ -25,7 +25,7 @@ permalink: /voltrix-tick-decoder-lite/
   </p>
 
   <div style="margin-top: 22px; display: flex; gap: 12px; flex-wrap: wrap;">
-    <a href="https://drive.google.com/file/d/1XoC2sxBRmsj3j1czXSvn2t_Cc5WKsKlv/view?usp=sharing" target="_blank" rel="noopener noreferrer"
+    <a href="https://drive.google.com/file/d/1pukxy4KchoygDPYv_XzW0EDNdSygyHlg/view?usp=sharing" target="_blank" rel="noopener noreferrer"
        style="display: inline-flex; align-items: center; gap: 8px; background: linear-gradient(135deg, #15803d 0%, #166534 100%); border: 1px solid #22c55e; color: #ffffff; padding: 10px 22px; border-radius: 6px; text-decoration: none; font-family: monospace; font-size: 14px; font-weight: bold; box-shadow: 0 0 16px rgba(34,197,94,0.35); transition: 0.2s;">
       <svg height="18" width="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle;">
         <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
