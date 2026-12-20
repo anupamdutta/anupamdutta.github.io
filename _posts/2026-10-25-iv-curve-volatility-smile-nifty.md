@@ -245,6 +245,8 @@ The far OTM strike stands out.
 
 That does not automatically make it a bad purchase. The higher IV may reflect legitimate demand or a particular risk embedded in that strike.
 
+One caution: wings are *structurally* higher in IV, because of skew. A far OTM strike will almost always sit above ATM. The useful question is not "is it higher than ATM?" but "is it higher than it normally is relative to ATM?" Compare today's skew with its own recent history.
+
 But it tells me not to assume that all strikes offer the same volatility value.
 
 I can compare alternatives before committing my capital.
@@ -309,6 +311,7 @@ Before buying a NIFTY Call or Put, I want answers to these questions:
 - **Expiry:** Am I comparing options with the same expiry?
 - **Event risk:** Is a scheduled event affecting volatility pricing?
 - **Liquidity:** Are the quotes reliable, with a reasonable bid-ask spread?
+- **Vega:** How much will I lose if IV drops 3 to 5 points, and can the expected move cover it?
 - **Risk and reward:** Is the potential payoff worth the premium and the risk of time decay or IV contraction?
 
 I do not need every answer to point in the same direction. I need to understand the trade I am entering.
@@ -340,3 +343,5 @@ But the option with the smallest premium is not necessarily the cheapest, and th
 That is what makes the IV Curve worth checking.
 
 Trade the setup. Respect the premium. Never confuse a low option price with a good deal.
+
+*Educational content only. Not investment advice. Options carry a risk of loss. Figures marked illustrative are not market data.*

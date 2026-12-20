@@ -13,8 +13,8 @@ I look at **what price is being forced to do**.
 
 That force comes from volatility. More specifically, **implied volatility**.
 
-IV is not prediction.  
-IV is positioning.
+IV is not a forecast of direction.  
+It is the price of expected movement, shaped by positioning and demand for protection.
 
 ---
 
@@ -27,7 +27,7 @@ Call buyers still lose money.
 
 Why?
 
-Because IV collapsed faster than price moved.
+Because IV collapsed faster than price moved. In option terms, the vega loss was larger than the delta gain.
 
 You were right on direction… and still wrong on the trade.
 
@@ -62,7 +62,7 @@ This is where edge lives.
 ### IV Expansion
 - Happens before events, breakouts, uncertainty  
 - Option premiums increase  
-- Even sideways price can still give gains  
+- Long-vega positions can gain even when price moves sideways  
 
 ### IV Compression (IV Crush)
 - Happens after events  
@@ -82,7 +82,7 @@ I don’t look at IV in isolation.
 
 I look at:
 
-- IV relative to its recent range  
+- IV relative to its own recent range (IV rank / percentile)  
 - IV vs India VIX (or broader volatility context)  
 - Where price is relative to key strikes  
 - Whether dealers are long or short gamma  
@@ -97,10 +97,10 @@ IV in context is information.
 I pay attention when:
 
 - IV is low and market is compressing  
-  → Potential expansion setup  
+  → Potential expansion setup (long-vega candidates, sized small)  
 
 - IV is high and event is near  
-  → Potential crush setup  
+  → Avoid buying premium; if selling, only with defined risk  
 
 - Price is stuck but premiums are rising  
   → Something is being priced in  
@@ -135,3 +135,5 @@ Your edge lives in the gap between the two.
 Trade less.  
 Observe volatility.  
 Execute when expectation is wrong.
+
+*Educational content only. Not investment advice. Options carry a risk of loss.*
