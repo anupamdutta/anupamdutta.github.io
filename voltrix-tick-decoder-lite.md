@@ -25,12 +25,12 @@ permalink: /voltrix-tick-decoder-lite/
 .vx .tw{overflow-x:auto;border:1px solid var(--bd);border-radius:10px}
 .vx table{width:100%;border-collapse:collapse;font-size:14px;margin:0}
 .vx th{background:rgba(56,189,248,.1);color:var(--ac);text-align:left;font-size:12px;letter-spacing:.08em;text-transform:uppercase;padding:12px 16px;border-bottom:1px solid var(--bd)}
-.vx td{padding:14px 16px;vertical-align:top;border-bottom:1px solid var(--bd)}
+.vx td{padding:14px 16px;vertical-align:top;border-bottom:1px solid var(--bd);color:#e2e8f0 !important;background:transparent}.vx td *{color:inherit}.vx td code{color:#7dd3fc !important}
 .vx tr:last-child td{border-bottom:0}
 .vx tbody tr:nth-child(even){background:rgba(148,163,184,.05)}
 .vx tbody tr:hover{background:rgba(56,189,248,.07)}
-.vx td:first-child{font-weight:600;color:#f1f5f9;white-space:nowrap}
-.vx td:first-child span{color:var(--ac);font-family:ui-monospace,Consolas,monospace;margin-right:10px}
+.vx td:first-child{font-weight:600;color:#ffffff !important;white-space:nowrap}
+.vx td:first-child span{color:var(--ac) !important;font-family:ui-monospace,Consolas,monospace;margin-right:10px}
 .vx code{font-size:12.5px}
 .vx .shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:18px}
 .vx .shot{border:1px solid var(--bd);border-radius:10px;padding:14px;background:rgba(15,23,42,.65)}
