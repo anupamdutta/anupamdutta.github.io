@@ -174,14 +174,25 @@ p {
 }
 
 /* ===== LINKS ===== */
-a {
-  color: #38bdf8;
+a,
+a:visited,
+.post-list h3 a,
+.post-list h3 a:visited,
+.post-link {
+  color: #86efac;
   text-decoration: none;
 }
 
-a:hover {
-  color: #0ea5e9;
-  text-shadow: 0 0 6px #38bdf8;
+a:hover,
+.post-list h3 a:hover,
+.post-link:hover {
+  color: #bbf7d0;
+  text-shadow: 0 0 6px rgba(134,239,172,0.6);
+}
+
+.tag {
+  display: inline-block;
+  margin: 4px 6px 0 0;
 }
 
 /* ===== CODE ===== */
