@@ -2,6 +2,8 @@
 layout: page
 title: Voltrix Tick Decoder Lite - Unified Suite
 permalink: /voltrix-tick-decoder-lite/
+image: /assets/voltrix-unified-panel.png
+description: Real-time CVD orderflow and Black-76 straddle analytics for Zerodha Kite and Delta Exchange India in one Windows desktop suite.
 ---
 
 <style>
