@@ -894,3 +894,40 @@ table thead tr {
 table tbody tr:nth-child(even) td { background: rgba(148,163,184,0.07) !important; }
 table tbody tr:hover td { background: rgba(56,189,248,0.08) !important; }
 
+
+/* ===== MOBILE: two-column tables become stacked cards ===== */
+@media (max-width: 768px) {
+  table:has(td:first-child:nth-last-child(2)) {
+    display: table;
+    width: 100%;
+    overflow: visible;
+    border: 0;
+  }
+  table:has(td:first-child:nth-last-child(2)) thead { display: none; }
+  table:has(td:first-child:nth-last-child(2)) tbody,
+  table:has(td:first-child:nth-last-child(2)) tr {
+    display: block;
+    width: 100%;
+  }
+  table:has(td:first-child:nth-last-child(2)) tr {
+    border: 1px solid rgba(148,163,184,0.25);
+    border-radius: 10px;
+    margin-bottom: 12px;
+    overflow: hidden;
+    background: rgba(15,23,42,0.55) !important;
+  }
+  td:first-child:nth-last-child(2),
+  td:first-child:nth-last-child(2) ~ td {
+    display: block !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    border: 0 !important;
+    background: transparent !important;
+  }
+  td:first-child:nth-last-child(2) {
+    color: #ffffff !important;
+    font-weight: 700;
+    padding-bottom: 2px;
+    border-bottom: 1px solid rgba(148,163,184,0.2) !important;
+  }
+}
