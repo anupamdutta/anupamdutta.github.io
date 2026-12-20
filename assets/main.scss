@@ -881,3 +881,16 @@ table td a { color: #86efac !important; }
   }
   .tw { overflow-x: visible !important; }
 }
+
+/* theme zebra rows are white; neutralise them */
+table tr,
+table tbody tr,
+table tbody tr:nth-child(even),
+table tbody tr:nth-child(odd),
+table thead tr {
+  background: transparent !important;
+  background-color: transparent !important;
+}
+table tbody tr:nth-child(even) td { background: rgba(148,163,184,0.07) !important; }
+table tbody tr:hover td { background: rgba(56,189,248,0.08) !important; }
+
