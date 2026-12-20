@@ -39,6 +39,10 @@ permalink: /voltrix-tick-decoder-lite/
 .vx .shot img{width:100%;display:block;border-radius:6px;border:1px solid #1e2d47}
 .vx .shot p{font-size:13px;color:var(--mu);margin:10px 2px 0}
 .vx .note{margin-top:32px;padding:14px 18px;border-left:3px solid #f59e0b;background:rgba(245,158,11,.07);border-radius:0 8px 8px 0;font-size:13px;color:var(--mu)}
+.vx .shot img{cursor:zoom-in;transition:opacity .15s}.vx .shot img:hover{opacity:.9}
+#vx-lb{position:fixed;inset:0;z-index:99999;background:rgba(2,6,23,.92);display:none;align-items:center;justify-content:center;padding:24px;cursor:zoom-out}
+#vx-lb.on{display:flex}#vx-lb img{max-width:96vw;max-height:92vh;border-radius:8px;box-shadow:0 10px 50px rgba(0,0,0,.7);border:1px solid rgba(148,163,184,.3)}
+#vx-lb b{position:absolute;top:14px;right:22px;color:#fff;font:400 34px/1 sans-serif}
 </style>
 
 <div class="vx">
@@ -124,3 +128,11 @@ permalink: /voltrix-tick-decoder-lite/
 <div class="note"><strong>Disclaimer:</strong> Market data, orderflow signals, and analytics provided by Voltrix Tick Decoder Lite are strictly for educational and research purposes only and do not constitute SEBI-registered financial or investment advice. Exchange names (NSE, BSE, MCX, Delta Exchange) are trademarks of their respective owners.</div>
 
 </div>
+
+<div id="vx-lb" role="dialog" aria-label="Enlarged screenshot"><b>&times;</b><img alt=""></div>
+<script>
+(function(){var lb=document.getElementById("vx-lb"),im=lb.querySelector("img");
+document.querySelectorAll(".vx .shot img").forEach(function(i){i.title="Click to enlarge";i.addEventListener("click",function(){im.src=i.src;im.alt=i.alt;lb.classList.add("on")})});
+lb.addEventListener("click",function(){lb.classList.remove("on")});
+document.addEventListener("keydown",function(e){if(e.key==="Escape")lb.classList.remove("on")});})();
+</script>
