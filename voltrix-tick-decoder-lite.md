@@ -141,13 +141,6 @@ description: Real-time CVD orderflow, Footprint, L2 Depth, and Black-76 straddle
 </table>
 </div>
 
-<h2>Delta Exchange India Terminal <span class="sec-tag sec">Secondary · Port 5058</span></h2>
-<div class="shot d">
-  <h3>Delta Exchange India Terminal · Port 5058</h3>
-  <img src="/assets/voltrix-delta-ui.png" alt="Voltrix Tick Decoder Lite Delta Exchange India Web UI showing BTC 47000 live CVD Intelligence, Tradester Pro, and Straddle Desk Analytics" />
-  <p>Streams live public <code>BTC</code> and <code>ETH</code> perpetuals and daily 12:00 UTC options with zero API keys, exact taker-aggressor CVD, multi-strike recording and auto-resume.</p>
-</div>
-
 <h2 id="requirements">System &amp; Licensing Requirements</h2>
 <div class="tw">
 <table>
