@@ -59,17 +59,19 @@ permalink: /about/
 </ul>
 
 <h2>What I Built: Voltrix Tick Decoder Lite</h2>
-<p>Over time, this research evolved into a structured framework and a working product. <strong>Voltrix Tick Decoder Lite</strong> is a standalone Windows desktop suite that decodes real-time orderflow and options analytics for <strong>Zerodha Kite</strong> (NIFTY, SENSEX, CRUDEOIL, NATURALGAS) and <strong>Delta Exchange India</strong> (BTC, ETH) from one unified control panel.</p>
+<p>Over time, this research evolved into a structured framework and a working product. <strong>Voltrix Tick Decoder Lite</strong> is a standalone Windows desktop suite launched from a compact <strong>PySide6 Command Center</strong>. Its primary engine decodes real-time orderflow and options analytics for <strong>Zerodha Kite</strong> across <strong>227+ NFO, BFO &amp; MCX scripts</strong> (indices, F&amp;O stocks &amp; commodities), alongside a secondary worker for <strong>Delta Exchange India</strong> (<code>BTC</code> &amp; <code>ETH</code> perpetuals and daily 12:00 UTC options).</p>
 
 <div class="tw" style="margin-top:16px">
 <table>
 <thead><tr><th>Module</th><th>What it does</th></tr></thead>
 <tbody>
-<tr><td>CVD Intelligence Matrix</td><td>Live orderflow across FUT/Spot, Call (CE) and Put (PE) legs: CVD Open/High/Low/Live, CVD VWAP, Net CVD, 5m/15m imbalance and Price vs CVD overlays.</td></tr>
-<tr><td>Black-76 Straddle Desk</td><td>Synchronized pair IV, Straddle VWAP (±1σ), live Greeks, RV/IV ratios and exact P&amp;L attribution (Gamma + Theta + Vega).</td></tr>
+<tr><td>Overview &amp; CVD Matrix</td><td>Live orderflow across FUT/Spot, Call (CE) and Put (PE) legs: CVD Open/High/Low/Live, CVD VWAP, Net CVD with stale-high guard, Buy/Sell VWAP, Kyle-Lambda Fair Price and a 60 FPS HiDPI <code>&lt;canvas&gt;</code> Price vs CVD overlay with live HUD.</td></tr>
+<tr><td>Candles &amp; Footprint</td><td>5m / 15m / 30m orderflow candles for FUT and CE+PE with synced crosshairs, POC markers, 3× stacked imbalances, trapped-trader detection, ΔOI, CNVD and click-to-pin level-wise Footprint inspection.</td></tr>
+<tr><td>Live L2 Depth &amp; Tape</td><td>Full 5-level Bid/Ask depth ladders for FUT, CE and PE with TBQ/TSQ imbalance, POC volume nodes, passive absorption walls and real-time aggressor-classified trade tape.</td></tr>
+<tr><td>Black-76 Straddle Desk</td><td>Dedicated full-session HiDPI Straddle chart with Short/Long Target &amp; Stop-Loss lines, Straddle VWAP (±1σ), Time-Adj IV%, live Greeks, RV/IV ratios and exact P&amp;L attribution (Gamma + Theta + Vega).</td></tr>
+<tr><td>CVD HH / LL Extremes</td><td>15s-grouped Major Higher Highs &amp; Lower Lows comparing Actual vs Equivalent Price, with clickable FUT/CE/PE Sync OHLC cards, Open IV, start-time Open DTE → Live DTE and Sync SF extremes.</td></tr>
 <tr><td>Tradester Pro</td><td>Long-only CE/PE entries, targets and stop-losses, gated by real-time Net CVD alignment and 5-minute flow checks.</td></tr>
-<tr><td>Recording &amp; Replay</td><td>Multi-stream tick history stored in daily SQLite WAL databases for instant post-market replay.</td></tr>
-<tr><td>Licensing</td><td>Offline RSA-2048 hardware-locked activation, verified locally.</td></tr>
+<tr><td>Automation &amp; Replay</td><td>In-Admin Instruments CSV updater, 5-min Enctoken health probes, zero-drop hot-swap, Mon–Fri Auto-TOTP scheduler, daily SQLite WAL replay and offline RSA-2048 hardware-locked licensing.</td></tr>
 </tbody>
 </table>
 </div>
