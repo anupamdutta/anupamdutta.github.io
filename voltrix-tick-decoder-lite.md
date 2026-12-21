@@ -50,30 +50,30 @@ description: Real-time CVD orderflow, Footprint, L2 Depth, and Black-76 straddle
 .vx .shot img:hover{opacity:.9}
 .vx .shot p{font-size:13px;color:var(--mu);margin:10px 2px 0}
 
-/* Kite Screenshots Slideshow */
-.vx .slider{border:1px solid rgba(56,189,248,.38);border-radius:12px;background:rgba(10,16,30,.9);overflow:hidden}
-.vx .slider-hd{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 14px;border-bottom:1px solid var(--bd);background:rgba(15,23,42,.85);flex-wrap:wrap}
-.vx .slider-title{font:700 12px ui-monospace,Consolas,monospace;letter-spacing:.06em;text-transform:uppercase;color:#38bdf8}
-.vx .slider-count{font:600 11.5px ui-monospace,Consolas,monospace;color:var(--mu)}
-.vx .slider-stage{position:relative;background:#070b14;overflow:hidden;height:min(70vh,660px)}
-.vx .slide{position:absolute;inset:0;opacity:0;pointer-events:none;transition:opacity .35s ease;display:flex;align-items:center;justify-content:center}
-.vx .slide.active{opacity:1;pointer-events:auto}
-.vx .slide img{width:100%;height:100%;object-fit:contain;display:block;cursor:zoom-in}
-.vx .snav{position:absolute;top:50%;transform:translateY(-50%);z-index:4;width:38px;height:38px;border-radius:999px;border:1px solid rgba(148,163,184,.35);background:rgba(7,11,20,.78);color:#f8fafc;font-size:22px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center}
-.vx .snav:hover{background:rgba(56,189,248,.22);border-color:#38bdf8}
-.vx .snav.prev{left:12px}
-.vx .snav.next{right:12px}
-.vx .slider-cap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 16px;border-top:1px solid var(--bd);flex-wrap:wrap}
-.vx .slider-cap p{margin:0;font-size:13.5px;color:#e2e8f0}
-.vx .slider-cap p b{color:#7dd3fc}
-.vx .dots{display:flex;gap:7px;align-items:center}
-.vx .dot{width:9px;height:9px;border-radius:999px;border:0;padding:0;background:rgba(148,163,184,.35);cursor:pointer;transition:all .2s}
-.vx .dot.active{width:24px;background:#38bdf8}
-.vx .thumbs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;padding:10px 14px 14px;background:rgba(7,11,20,.65);border-top:1px solid rgba(148,163,184,.12)}
-.vx .thumb{border:1px solid var(--bd);border-radius:6px;overflow:hidden;padding:0;background:#070b14;cursor:pointer;opacity:.55;transition:opacity .15s,border-color .15s}
-.vx .thumb:hover{opacity:.85}
-.vx .thumb.active{opacity:1;border-color:#38bdf8;box-shadow:0 0 0 1px rgba(56,189,248,.4)}
-.vx .thumb img{width:100%;height:58px;object-fit:cover;display:block}
+/* Kite Screenshots Slideshow (unique vx- prefix to avoid global .slider collision) */
+.vx .vx-carousel{position:relative;display:block;border:1px solid rgba(56,189,248,.38);border-radius:12px;background:rgba(10,16,30,.92);overflow:hidden;margin:0}
+.vx .vx-carousel-hd{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 14px;border-bottom:1px solid var(--bd);background:rgba(15,23,42,.88);flex-wrap:wrap}
+.vx .vx-carousel-title{font:700 12px ui-monospace,Consolas,monospace;letter-spacing:.06em;text-transform:uppercase;color:#38bdf8}
+.vx .vx-carousel-count{font:600 11.5px ui-monospace,Consolas,monospace;color:var(--mu)}
+.vx .vx-carousel-stage{position:relative;background:#070b14;overflow:hidden;height:min(70vh,660px)}
+.vx .vx-slide{position:absolute;inset:0;opacity:0;pointer-events:none;transition:opacity .35s ease;display:flex;align-items:center;justify-content:center;padding:8px}
+.vx .vx-slide.active{opacity:1;pointer-events:auto}
+.vx .vx-slide img{width:100%;height:100%;object-fit:contain;display:block;cursor:zoom-in}
+.vx .vx-snav{position:absolute;top:50%;transform:translateY(-50%);z-index:4;width:38px;height:38px;border-radius:999px;border:1px solid rgba(148,163,184,.35);background:rgba(7,11,20,.82);color:#f8fafc;font-size:22px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center}
+.vx .vx-snav:hover{background:rgba(56,189,248,.22);border-color:#38bdf8}
+.vx .vx-snav.prev{left:12px}
+.vx .vx-snav.next{right:12px}
+.vx .vx-carousel-cap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 16px;border-top:1px solid var(--bd);flex-wrap:wrap;background:rgba(10,16,30,.95)}
+.vx .vx-carousel-cap p{margin:0;font-size:13.5px;color:#e2e8f0}
+.vx .vx-carousel-cap p b{color:#7dd3fc}
+.vx .vx-dots{display:flex;gap:7px;align-items:center}
+.vx .vx-dot{width:9px;height:9px;border-radius:999px;border:0;padding:0;background:rgba(148,163,184,.35);cursor:pointer;transition:all .2s}
+.vx .vx-dot.active{width:24px;background:#38bdf8}
+.vx .vx-thumbs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;padding:10px 14px 14px;background:rgba(7,11,20,.72);border-top:1px solid rgba(148,163,184,.12)}
+.vx .vx-thumb{border:1px solid var(--bd);border-radius:6px;overflow:hidden;padding:0;background:#070b14;cursor:pointer;opacity:.55;transition:opacity .15s,border-color .15s}
+.vx .vx-thumb:hover{opacity:.85}
+.vx .vx-thumb.active{opacity:1;border-color:#38bdf8;box-shadow:0 0 0 1px rgba(56,189,248,.4)}
+.vx .vx-thumb img{width:100%;height:58px;object-fit:cover;display:block}
 
 .vx .note{margin-top:32px;padding:14px 18px;border-left:3px solid #f59e0b;background:rgba(245,158,11,.07);border-radius:0 8px 8px 0;font-size:13px;color:var(--mu)}
 #vx-lb{position:fixed;inset:0;z-index:99999;background:rgba(2,6,23,.92);display:none;align-items:center;justify-content:center;padding:24px;cursor:zoom-out}
@@ -81,7 +81,7 @@ description: Real-time CVD orderflow, Footprint, L2 Depth, and Black-76 straddle
 #vx-lb b{position:absolute;top:14px;right:22px;color:#fff;font:400 34px/1 sans-serif}
 
 @media (max-width:640px){
-  .vx .thumb img{height:38px}
+  .vx .vx-thumb img{height:38px}
 }
 </style>
 
@@ -164,46 +164,46 @@ description: Real-time CVD orderflow, Footprint, L2 Depth, and Black-76 straddle
 </div>
 
 <h2 id="kite-slideshow">Zerodha Kite Screenshots <span class="sec-tag pri">Primary Engine · 5 Slides</span></h2>
-<div class="slider" id="vx-slider" tabindex="0" aria-label="Zerodha Kite Screenshots Slideshow">
-  <div class="slider-hd">
-    <span class="slider-title">Zerodha Kite · Port 5057</span>
-    <span class="slider-count" id="vx-scount">1 / 5</span>
+<div class="vx-carousel" id="vx-slider" tabindex="0" aria-label="Zerodha Kite Screenshots Slideshow">
+  <div class="vx-carousel-hd">
+    <span class="vx-carousel-title">Zerodha Kite · Port 5057</span>
+    <span class="vx-carousel-count" id="vx-scount">1 / 5</span>
   </div>
-  <div class="slider-stage">
-    <button class="snav prev" type="button" aria-label="Previous screenshot" onclick="vxSlide(-1)">&#8249;</button>
-    <div class="slide active" data-cap="<b>1. Overview &amp; CVD Desk:</b> Dual-pane HiDPI Price vs CVD overlay with live HUD (Px O→C, VWAP, B/S VW, Eq Px, Kyle Fair), active-recording banner pills, and Tradester Pro levels.">
+  <div class="vx-carousel-stage">
+    <button class="vx-snav prev" type="button" aria-label="Previous screenshot" onclick="vxSlide(-1)">&#8249;</button>
+    <div class="vx-slide active" data-cap="<b>1. Overview &amp; CVD Desk:</b> Dual-pane HiDPI Price vs CVD overlay with live HUD (Px O→C, VWAP, B/S VW, Eq Px, Kyle Fair), active-recording banner pills, and Tradester Pro levels.">
       <img src="/assets/voltrix-kite-2.png" alt="Voltrix Zerodha Kite Overview and CVD Desk with HiDPI Price vs CVD overlay chart">
     </div>
-    <div class="slide" data-cap="<b>2. Candles &amp; Footprint:</b> 5m / 15m / 30m orderflow candles for Futures and Options (CE+PE), synced crosshair tooltips, POC markers, traps, ΔOI, CNVD, and click-to-pin level-wise Footprint ladder.">
+    <div class="vx-slide" data-cap="<b>2. Candles &amp; Footprint:</b> 5m / 15m / 30m orderflow candles for Futures and Options (CE+PE), synced crosshair tooltips, POC markers, traps, ΔOI, CNVD, and click-to-pin level-wise Footprint ladder.">
       <img src="/assets/voltrix-kite-3.png" alt="Voltrix Zerodha Kite Candles and level-wise Footprint tab">
     </div>
-    <div class="slide" data-cap="<b>3. Live L2 Depth &amp; Tape:</b> Full 5-level Bid/Ask depth ladders for FUT, CE and PE with TBQ/TSQ, POC volume nodes, passive absorption walls, and aggressor-classified trade tape.">
+    <div class="vx-slide" data-cap="<b>3. Live L2 Depth &amp; Tape:</b> Full 5-level Bid/Ask depth ladders for FUT, CE and PE with TBQ/TSQ, POC volume nodes, passive absorption walls, and aggressor-classified trade tape.">
       <img src="/assets/voltrix-kite-4.png" alt="Voltrix Zerodha Kite Live L2 Depth and aggressor trade tape">
     </div>
-    <div class="slide" data-cap="<b>4. Straddle Desk Analytics:</b> Full-session HiDPI Straddle chart with Short/Long Target &amp; Stop-Loss lines, right-axis price pills, ±1σ VWAP band, Time-Adj IV%, exact Black-76 P&amp;L attribution, and Greeks.">
+    <div class="vx-slide" data-cap="<b>4. Straddle Desk Analytics:</b> Full-session HiDPI Straddle chart with Short/Long Target &amp; Stop-Loss lines, right-axis price pills, ±1σ VWAP band, Time-Adj IV%, exact Black-76 P&amp;L attribution, and Greeks.">
       <img src="/assets/voltrix-kite-1.png" alt="Voltrix Zerodha Kite Straddle Desk with Target and Stop-Loss lines">
     </div>
-    <div class="slide" data-cap="<b>5. CVD HH / LL Extremes:</b> Clickable FUT/CE/PE sync OHLC cards, Open IV &amp; DTE, Sync SF High/Low/Current with IVs, and 15s-grouped Major Higher Highs / Lower Lows comparing Actual vs Equivalent Price.">
+    <div class="vx-slide" data-cap="<b>5. CVD HH / LL Extremes:</b> Clickable FUT/CE/PE sync OHLC cards, Open IV &amp; DTE, Sync SF High/Low/Current with IVs, and 15s-grouped Major Higher Highs / Lower Lows comparing Actual vs Equivalent Price.">
       <img src="/assets/voltrix-kite-5.png" alt="Voltrix Zerodha Kite CVD Higher Highs and Lower Lows Extremes tab">
     </div>
-    <button class="snav next" type="button" aria-label="Next screenshot" onclick="vxSlide(1)">&#8250;</button>
+    <button class="vx-snav next" type="button" aria-label="Next screenshot" onclick="vxSlide(1)">&#8250;</button>
   </div>
-  <div class="slider-cap">
+  <div class="vx-carousel-cap">
     <p id="vx-scap"><b>1. Overview &amp; CVD Desk:</b> Dual-pane HiDPI Price vs CVD overlay with live HUD (Px O→C, VWAP, B/S VW, Eq Px, Kyle Fair), active-recording banner pills, and Tradester Pro levels.</p>
-    <div class="dots" id="vx-dots">
-      <button class="dot active" type="button" aria-label="Slide 1" onclick="vxGo(0)"></button>
-      <button class="dot" type="button" aria-label="Slide 2" onclick="vxGo(1)"></button>
-      <button class="dot" type="button" aria-label="Slide 3" onclick="vxGo(2)"></button>
-      <button class="dot" type="button" aria-label="Slide 4" onclick="vxGo(3)"></button>
-      <button class="dot" type="button" aria-label="Slide 5" onclick="vxGo(4)"></button>
+    <div class="vx-dots" id="vx-dots">
+      <button class="vx-dot active" type="button" aria-label="Slide 1" onclick="vxGo(0)"></button>
+      <button class="vx-dot" type="button" aria-label="Slide 2" onclick="vxGo(1)"></button>
+      <button class="vx-dot" type="button" aria-label="Slide 3" onclick="vxGo(2)"></button>
+      <button class="vx-dot" type="button" aria-label="Slide 4" onclick="vxGo(3)"></button>
+      <button class="vx-dot" type="button" aria-label="Slide 5" onclick="vxGo(4)"></button>
     </div>
   </div>
-  <div class="thumbs" id="vx-thumbs">
-    <button class="thumb active" type="button" onclick="vxGo(0)"><img src="/assets/voltrix-kite-2.png" alt="Overview"></button>
-    <button class="thumb" type="button" onclick="vxGo(1)"><img src="/assets/voltrix-kite-3.png" alt="Footprint"></button>
-    <button class="thumb" type="button" onclick="vxGo(2)"><img src="/assets/voltrix-kite-4.png" alt="L2 Depth"></button>
-    <button class="thumb" type="button" onclick="vxGo(3)"><img src="/assets/voltrix-kite-1.png" alt="Straddle Desk"></button>
-    <button class="thumb" type="button" onclick="vxGo(4)"><img src="/assets/voltrix-kite-5.png" alt="CVD HH/LL"></button>
+  <div class="vx-thumbs" id="vx-thumbs">
+    <button class="vx-thumb active" type="button" onclick="vxGo(0)"><img src="/assets/voltrix-kite-2.png" alt="Overview"></button>
+    <button class="vx-thumb" type="button" onclick="vxGo(1)"><img src="/assets/voltrix-kite-3.png" alt="Footprint"></button>
+    <button class="vx-thumb" type="button" onclick="vxGo(2)"><img src="/assets/voltrix-kite-4.png" alt="L2 Depth"></button>
+    <button class="vx-thumb" type="button" onclick="vxGo(3)"><img src="/assets/voltrix-kite-1.png" alt="Straddle Desk"></button>
+    <button class="vx-thumb" type="button" onclick="vxGo(4)"><img src="/assets/voltrix-kite-5.png" alt="CVD HH/LL"></button>
   </div>
 </div>
 
@@ -214,9 +214,9 @@ description: Real-time CVD orderflow, Footprint, L2 Depth, and Black-76 straddle
 <div id="vx-lb" role="dialog" aria-label="Enlarged screenshot"><b>&times;</b><img alt=""></div>
 <script>
 (function(){
-  var slides=document.querySelectorAll("#vx-slider .slide"),
-      dots=document.querySelectorAll("#vx-dots .dot"),
-      thumbs=document.querySelectorAll("#vx-thumbs .thumb"),
+  var slides=document.querySelectorAll("#vx-slider .vx-slide"),
+      dots=document.querySelectorAll("#vx-dots .vx-dot"),
+      thumbs=document.querySelectorAll("#vx-thumbs .vx-thumb"),
       cap=document.getElementById("vx-scap"),
       cnt=document.getElementById("vx-scount"),
       slider=document.getElementById("vx-slider"),
@@ -245,7 +245,7 @@ description: Real-time CVD orderflow, Footprint, L2 Depth, and Black-76 straddle
     start();
   }
   var lb=document.getElementById("vx-lb"),im=lb.querySelector("img");
-  document.querySelectorAll(".vx .shot img, #vx-slider .slide img").forEach(function(i){
+  document.querySelectorAll(".vx .shot img, #vx-slider .vx-slide img").forEach(function(i){
     i.title="Click to enlarge";
     i.addEventListener("click",function(){im.src=i.src;im.alt=i.alt;lb.classList.add("on");});
   });
