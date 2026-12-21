@@ -76,7 +76,7 @@ permalink: /about/
 
 <div class="shots">
   <div class="shot"><h3>Unified Control Panel</h3><img src="/assets/voltrix-unified-panel.png" alt="Voltrix Unified Control Panel"></div>
-  <div class="shot"><h3>Zerodha Kite Terminal</h3><img src="/assets/voltrix-kite-ui.png" alt="Voltrix Zerodha Kite terminal"></div>
+  <div class="shot"><h3>Zerodha Kite Terminal</h3><img src="/assets/voltrix-kite-2.png" alt="Voltrix Zerodha Kite terminal"></div>
 </div>
 
 <div class="cta"><a class="btn" href="/voltrix-tick-decoder-lite/">View Voltrix Tick Decoder Lite →</a></div>

@@ -9,8 +9,9 @@ description: Real-time CVD orderflow, Footprint, L2 Depth, and Black-76 straddle
 <style>
 .vx{--bd:rgba(148,163,184,.22);--ac:#38bdf8;--tx:#cbd5e1;--mu:#94a3b8;color:var(--tx);line-height:1.65}
 .vx *{box-sizing:border-box}
-.vx .hero{padding:24px 28px 28px;border:1px solid rgba(56,189,248,.32);border-radius:12px;background:linear-gradient(135deg,rgba(56,189,248,.09),rgba(15,23,42,.88));margin-bottom:12px}
-.vx .hero-img{width:100%;max-height:360px;object-fit:cover;object-position:center;border-radius:9px;border:1px solid rgba(56,189,248,.28);margin-bottom:18px;display:block;box-shadow:0 8px 28px rgba(2,6,23,.5)}
+.vx .hero{padding:0;border:1px solid rgba(56,189,248,.32);border-radius:12px;background:linear-gradient(135deg,rgba(56,189,248,.08),rgba(15,23,42,.92));margin-bottom:14px;overflow:hidden;box-shadow:0 10px 34px rgba(2,6,23,.48)}
+.vx .hero-img{width:100%;height:auto;display:block;border-bottom:1px solid rgba(56,189,248,.24)}
+.vx .hero-body{padding:22px 26px 26px}
 .vx .badges{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
 .vx .badge{font:600 11px/1 ui-monospace,Consolas,monospace;letter-spacing:.06em;padding:6px 11px;border-radius:999px;border:1px solid;text-transform:uppercase}
 .vx .b1{color:#38bdf8;border-color:#38bdf8;background:rgba(56,189,248,.12)}
@@ -54,7 +55,7 @@ description: Real-time CVD orderflow, Footprint, L2 Depth, and Black-76 straddle
 .vx .slider-hd{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 14px;border-bottom:1px solid var(--bd);background:rgba(15,23,42,.85);flex-wrap:wrap}
 .vx .slider-title{font:700 12px ui-monospace,Consolas,monospace;letter-spacing:.06em;text-transform:uppercase;color:#38bdf8}
 .vx .slider-count{font:600 11.5px ui-monospace,Consolas,monospace;color:var(--mu)}
-.vx .slider-stage{position:relative;background:#070b14;overflow:hidden;aspect-ratio:16/9}
+.vx .slider-stage{position:relative;background:#070b14;overflow:hidden;height:min(70vh,660px)}
 .vx .slide{position:absolute;inset:0;opacity:0;pointer-events:none;transition:opacity .35s ease;display:flex;align-items:center;justify-content:center}
 .vx .slide.active{opacity:1;pointer-events:auto}
 .vx .slide img{width:100%;height:100%;object-fit:contain;display:block;cursor:zoom-in}
@@ -88,17 +89,19 @@ description: Real-time CVD orderflow, Footprint, L2 Depth, and Black-76 straddle
 
 <div class="hero">
   <img class="hero-img" src="/assets/voltrix_hero.png" alt="Voltrix Tick Decoder Lite — Complete CVD Intelligence &amp; Orderflow Suite" />
-  <div class="badges">
-    <span class="badge b1">Primary · Zerodha Kite · 227+ NFO / BFO / MCX</span>
-    <span class="badge b2">Secondary · Delta Exchange India · BTC / ETH</span>
-    <span class="badge b3">CVD · Footprint · L2 Depth · Straddle Desk</span>
-    <span class="badge b4">Windows 10 / 11 (64-bit) · PySide6</span>
-  </div>
-  <p><strong>Voltrix Tick Decoder Lite :: Unified Suite</strong> is a standalone Windows desktop terminal controlled by a compact <strong>PySide6 Command Center</strong>. Its primary engine — <strong>Zerodha Kite (Port 5057)</strong> — covers <strong>all 227+ NFO, BFO &amp; MCX scripts</strong> with CVD orderflow, level-wise Footprint, 5-level L2 Depth, HiDPI Canvas Straddle Desk, and Major CVD HH/LL tracking. It also bundles a secondary worker for <strong>Delta Exchange India (Port 5058)</strong> covering <code>BTC</code> and <code>ETH</code> perpetuals and daily 12:00 UTC options.</p>
-  <div class="cta">
-    <a class="btn btn-p" href="https://drive.google.com/file/d/1pukxy4KchoygDPYv_XzW0EDNdSygyHlg/view?usp=sharing" target="_blank" rel="noopener noreferrer">⬇ Download Voltrix Unified Suite (.exe)</a>
-    <a class="btn btn-s" href="#kite-slideshow">Live Screenshots ↓</a>
-    <a class="btn btn-g" href="#requirements">Requirements &amp; Licensing ↓</a>
+  <div class="hero-body">
+    <div class="badges">
+      <span class="badge b1">Primary · Zerodha Kite · 227+ NFO / BFO / MCX</span>
+      <span class="badge b2">Secondary · Delta Exchange India · BTC / ETH</span>
+      <span class="badge b3">CVD · Footprint · L2 Depth · Straddle Desk</span>
+      <span class="badge b4">Windows 10 / 11 (64-bit) · PySide6</span>
+    </div>
+    <p><strong>Voltrix Tick Decoder Lite :: Unified Suite</strong> is a standalone Windows desktop terminal controlled by a compact <strong>PySide6 Command Center</strong>. Its primary engine — <strong>Zerodha Kite (Port 5057)</strong> — covers <strong>all 227+ NFO, BFO &amp; MCX scripts</strong> with CVD orderflow, level-wise Footprint, 5-level L2 Depth, HiDPI Canvas Straddle Desk, and Major CVD HH/LL tracking. It also bundles a secondary worker for <strong>Delta Exchange India (Port 5058)</strong> covering <code>BTC</code> and <code>ETH</code> perpetuals and daily 12:00 UTC options.</p>
+    <div class="cta">
+      <a class="btn btn-p" href="https://drive.google.com/file/d/1pukxy4KchoygDPYv_XzW0EDNdSygyHlg/view?usp=sharing" target="_blank" rel="noopener noreferrer">⬇ Download Voltrix Unified Suite (.exe)</a>
+      <a class="btn btn-s" href="#kite-slideshow">Live Screenshots ↓</a>
+      <a class="btn btn-g" href="#requirements">Requirements &amp; Licensing ↓</a>
+    </div>
   </div>
 </div>
 
@@ -168,25 +171,25 @@ description: Real-time CVD orderflow, Footprint, L2 Depth, and Black-76 straddle
   </div>
   <div class="slider-stage">
     <button class="snav prev" type="button" aria-label="Previous screenshot" onclick="vxSlide(-1)">&#8249;</button>
-    <div class="slide active" data-cap="<b>Overview &amp; CVD Desk:</b> Dual-pane HiDPI Price vs CVD overlay with live HUD (Px O→C, VWAP, B/S VW, Eq Px, Kyle Fair), active-recording banner pills, and Tradester Pro levels.">
-      <img src="/assets/voltrix-kite-1.png" alt="Voltrix Zerodha Kite Overview and CVD Desk with HiDPI Price vs CVD overlay chart">
+    <div class="slide active" data-cap="<b>1. Overview &amp; CVD Desk:</b> Dual-pane HiDPI Price vs CVD overlay with live HUD (Px O→C, VWAP, B/S VW, Eq Px, Kyle Fair), active-recording banner pills, and Tradester Pro levels.">
+      <img src="/assets/voltrix-kite-2.png" alt="Voltrix Zerodha Kite Overview and CVD Desk with HiDPI Price vs CVD overlay chart">
     </div>
-    <div class="slide" data-cap="<b>Candles &amp; Footprint:</b> 5m / 15m / 30m orderflow candles for Futures and Options (CE+PE), synced crosshair tooltips, POC markers, traps, ΔOI, CNVD, and click-to-pin level-wise Footprint ladder.">
-      <img src="/assets/voltrix-kite-2.png" alt="Voltrix Zerodha Kite Candles and level-wise Footprint tab">
+    <div class="slide" data-cap="<b>2. Candles &amp; Footprint:</b> 5m / 15m / 30m orderflow candles for Futures and Options (CE+PE), synced crosshair tooltips, POC markers, traps, ΔOI, CNVD, and click-to-pin level-wise Footprint ladder.">
+      <img src="/assets/voltrix-kite-3.png" alt="Voltrix Zerodha Kite Candles and level-wise Footprint tab">
     </div>
-    <div class="slide" data-cap="<b>Live L2 Depth &amp; Tape:</b> Full 5-level Bid/Ask depth ladders for FUT, CE and PE with TBQ/TSQ, POC volume nodes, passive absorption walls, and aggressor-classified trade tape.">
-      <img src="/assets/voltrix-kite-3.png" alt="Voltrix Zerodha Kite Live L2 Depth and aggressor trade tape">
+    <div class="slide" data-cap="<b>3. Live L2 Depth &amp; Tape:</b> Full 5-level Bid/Ask depth ladders for FUT, CE and PE with TBQ/TSQ, POC volume nodes, passive absorption walls, and aggressor-classified trade tape.">
+      <img src="/assets/voltrix-kite-4.png" alt="Voltrix Zerodha Kite Live L2 Depth and aggressor trade tape">
     </div>
-    <div class="slide" data-cap="<b>Straddle Desk Analytics:</b> Full-session HiDPI Straddle chart with Short/Long Target &amp; Stop-Loss lines, right-axis price pills, ±1σ VWAP band, Time-Adj IV%, exact Black-76 P&amp;L attribution, and Greeks.">
-      <img src="/assets/voltrix-kite-4.png" alt="Voltrix Zerodha Kite Straddle Desk with Target and Stop-Loss lines">
+    <div class="slide" data-cap="<b>4. Straddle Desk Analytics:</b> Full-session HiDPI Straddle chart with Short/Long Target &amp; Stop-Loss lines, right-axis price pills, ±1σ VWAP band, Time-Adj IV%, exact Black-76 P&amp;L attribution, and Greeks.">
+      <img src="/assets/voltrix-kite-1.png" alt="Voltrix Zerodha Kite Straddle Desk with Target and Stop-Loss lines">
     </div>
-    <div class="slide" data-cap="<b>CVD HH / LL Extremes:</b> Clickable FUT/CE/PE sync OHLC cards, Open IV &amp; DTE, Sync SF High/Low/Current with IVs, and 15s-grouped Major Higher Highs / Lower Lows comparing Actual vs Equivalent Price.">
+    <div class="slide" data-cap="<b>5. CVD HH / LL Extremes:</b> Clickable FUT/CE/PE sync OHLC cards, Open IV &amp; DTE, Sync SF High/Low/Current with IVs, and 15s-grouped Major Higher Highs / Lower Lows comparing Actual vs Equivalent Price.">
       <img src="/assets/voltrix-kite-5.png" alt="Voltrix Zerodha Kite CVD Higher Highs and Lower Lows Extremes tab">
     </div>
     <button class="snav next" type="button" aria-label="Next screenshot" onclick="vxSlide(1)">&#8250;</button>
   </div>
   <div class="slider-cap">
-    <p id="vx-scap"><b>Overview &amp; CVD Desk:</b> Dual-pane HiDPI Price vs CVD overlay with live HUD (Px O→C, VWAP, B/S VW, Eq Px, Kyle Fair), active-recording banner pills, and Tradester Pro levels.</p>
+    <p id="vx-scap"><b>1. Overview &amp; CVD Desk:</b> Dual-pane HiDPI Price vs CVD overlay with live HUD (Px O→C, VWAP, B/S VW, Eq Px, Kyle Fair), active-recording banner pills, and Tradester Pro levels.</p>
     <div class="dots" id="vx-dots">
       <button class="dot active" type="button" aria-label="Slide 1" onclick="vxGo(0)"></button>
       <button class="dot" type="button" aria-label="Slide 2" onclick="vxGo(1)"></button>
@@ -196,10 +199,10 @@ description: Real-time CVD orderflow, Footprint, L2 Depth, and Black-76 straddle
     </div>
   </div>
   <div class="thumbs" id="vx-thumbs">
-    <button class="thumb active" type="button" onclick="vxGo(0)"><img src="/assets/voltrix-kite-1.png" alt="Overview"></button>
-    <button class="thumb" type="button" onclick="vxGo(1)"><img src="/assets/voltrix-kite-2.png" alt="Footprint"></button>
-    <button class="thumb" type="button" onclick="vxGo(2)"><img src="/assets/voltrix-kite-3.png" alt="L2 Depth"></button>
-    <button class="thumb" type="button" onclick="vxGo(3)"><img src="/assets/voltrix-kite-4.png" alt="Straddle Desk"></button>
+    <button class="thumb active" type="button" onclick="vxGo(0)"><img src="/assets/voltrix-kite-2.png" alt="Overview"></button>
+    <button class="thumb" type="button" onclick="vxGo(1)"><img src="/assets/voltrix-kite-3.png" alt="Footprint"></button>
+    <button class="thumb" type="button" onclick="vxGo(2)"><img src="/assets/voltrix-kite-4.png" alt="L2 Depth"></button>
+    <button class="thumb" type="button" onclick="vxGo(3)"><img src="/assets/voltrix-kite-1.png" alt="Straddle Desk"></button>
     <button class="thumb" type="button" onclick="vxGo(4)"><img src="/assets/voltrix-kite-5.png" alt="CVD HH/LL"></button>
   </div>
 </div>
