@@ -84,15 +84,18 @@ permalink: /about/
 <div class="cta"><a class="btn" href="/voltrix-tick-decoder-lite/">View Voltrix Tick Decoder Lite →</a></div>
 
 <h2>Who It Is For</h2>
-<p>The tools are intended for advanced option traders, quantitative researchers and derivatives professionals. To make practical use of the outputs, users should have a sound understanding of:</p>
+<p>The tools are intended for advanced option traders, orderflow specialists, quantitative researchers and derivatives professionals. To make practical use of the outputs, users should have a sound understanding of:</p>
 <ul class="pl">
+  <li><strong>Orderflow &amp; Cumulative Volume Delta (CVD)</strong> — aggressive buying vs. selling pressure, delta divergence, absorption and trapped-trader dynamics</li>
+  <li><strong>Footprint Charts &amp; L2 Depth</strong> — bid/ask imbalances (3× stacked), point-of-control (POC) shifts, iceberg walls and tape reading</li>
+  <li><strong>Market Profile &amp; Volume Profile</strong> — auction market theory, value areas, high/low volume nodes and intraday acceptance vs. rejection</li>
   <li>Black-76 / Black-Scholes option pricing</li>
   <li>Synthetic Futures and Put-Call Parity dynamics</li>
   <li>Implied Volatility skew and smile structure</li>
   <li>Option Greeks and dynamic dealer hedging</li>
   <li>Indian F&amp;O market microstructure</li>
 </ul>
-<p>For traders who wish to understand the underlying mathematical framework and its practical application, I also conduct a structured training program covering the theory, quantitative concepts and real-market implementation.</p>
+<p>For traders who wish to understand the underlying mathematical and orderflow framework and its practical application, I also conduct a structured training program covering auction/orderflow theory, Footprint &amp; Market Profile execution, quantitative options concepts and real-market implementation.</p>
 
 <h2>Philosophy</h2>
 <p>I don't believe in prediction. I believe in:</p>
