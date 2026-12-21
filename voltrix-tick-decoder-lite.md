@@ -99,7 +99,7 @@ description: Real-time CVD orderflow, Footprint, L2 Depth, and Black-76 straddle
 <div class="vx">
 
 <div class="hero">
-  <img class="hero-img" src="/assets/voltrix_hero.png" alt="Voltrix Tick Decoder Lite — Complete CVD Intelligence &amp; Orderflow Suite" />
+  <img class="hero-img" src="/assets/voltrix_hero.png" alt="Voltrix Tick Decoder Lite - Complete CVD Intelligence &amp; Orderflow Suite" />
   <div class="hero-body">
     <div class="badges">
       <span class="badge b1">Primary · Zerodha Kite · 227+ NFO / BFO / MCX</span>
@@ -107,7 +107,7 @@ description: Real-time CVD orderflow, Footprint, L2 Depth, and Black-76 straddle
       <span class="badge b3">CVD · Footprint · L2 Depth · Straddle Desk</span>
       <span class="badge b4">Windows 10 / 11 (64-bit) · PySide6</span>
     </div>
-    <p><strong>Voltrix Tick Decoder Lite :: Unified Suite</strong> is a standalone Windows desktop terminal controlled by a compact <strong>PySide6 Command Center</strong>. Its primary engine — <strong>Zerodha Kite (Port 5057)</strong> — covers <strong>all 227+ NFO, BFO &amp; MCX scripts</strong> with CVD orderflow, level-wise Footprint, 5-level L2 Depth, HiDPI Canvas Straddle Desk, and Major CVD HH/LL tracking. It also bundles a secondary worker for <strong>Delta Exchange India (Port 5058)</strong> covering <code>BTC</code> and <code>ETH</code> perpetuals and daily 12:00 UTC options.</p>
+    <p><strong>Voltrix Tick Decoder Lite :: Unified Suite</strong> is a standalone Windows desktop terminal controlled by a compact <strong>PySide6 Command Center</strong>. Its primary engine, <strong>Zerodha Kite (Port 5057)</strong>, covers <strong>all 227+ NFO, BFO &amp; MCX scripts</strong> with CVD orderflow, level-wise Footprint, 5-level L2 Depth, HiDPI Canvas Straddle Desk, and Major CVD HH/LL tracking. It also bundles a secondary worker for <strong>Delta Exchange India (Port 5058)</strong> covering <code>BTC</code> and <code>ETH</code> perpetuals and daily 12:00 UTC options.</p>
     <div class="cta">
       <a class="btn btn-p" href="https://drive.google.com/file/d/1pukxy4KchoygDPYv_XzW0EDNdSygyHlg/view?usp=sharing" target="_blank" rel="noopener noreferrer">⬇ Download Voltrix Unified Suite (.exe)</a>
       <a class="btn btn-s" href="#kite-slideshow">Live Screenshots ↓</a>
@@ -133,7 +133,7 @@ description: Real-time CVD orderflow, Footprint, L2 Depth, and Black-76 straddle
 <tr><td><span>04</span>Live L2 Depth &amp; Tape</td><td>Full 5-level Bid/Ask depth ladders for FUT, CE and PE with TBQ/TSQ imbalance, POC volume nodes, passive iceberg absorption walls and real-time aggressor-classified trade tape.</td></tr>
 <tr><td><span>05</span>Dedicated Straddle Desk</td><td>Full-session HiDPI Straddle chart (no 4-hour truncation) with Short/Long <strong>Target %</strong> &amp; <strong>Stop-Loss %</strong> lines, right-axis price pills, <code>±1σ</code> VWAP bands, Time-Adj IV%, Greeks and exact Black-76 P&amp;L attribution.</td></tr>
 <tr><td><span>06</span>CVD HH / LL Extremes</td><td>15s-grouped Major Higher Highs &amp; Lower Lows comparing Actual vs Equivalent Price, paired with clickable FUT/CE/PE Sync OHLC cards, Open IV, start-time Open DTE → Live DTE, and Sync SF High/Low/Current.</td></tr>
-<tr><td><span>07</span>Tradester Pro (Long-Only)</td><td>Projected Synthetic Forward range levels, CE/PE buy entries with max-chase limits, targets and valuation stop-losses — gated by real-time FUT/CE/PE Net CVD alignment and 5-minute flow checks.</td></tr>
+<tr><td><span>07</span>Tradester Pro (Long-Only)</td><td>Projected Synthetic Forward range levels, CE/PE buy entries with max-chase limits, targets and valuation stop-losses, gated by real-time FUT/CE/PE Net CVD alignment and 5-minute flow checks.</td></tr>
 <tr><td><span>08</span>Auto-TOTP Bot &amp; Bridge</td><td>Silent 5-minute Enctoken health probes, zero-drop hot-swap, Mon–Fri Auto-TOTP scheduler, dynamic banner price pills (active recordings only), collapsible tool panel, and <code>keep_recording.py</code> zero-gap rebuild bridge.</td></tr>
 </tbody>
 </table>
@@ -158,7 +158,7 @@ description: Real-time CVD orderflow, Footprint, L2 Depth, and Black-76 straddle
 <thead><tr><th>Requirement</th><th>Details</th></tr></thead>
 <tbody>
 <tr><td>Operating System</td><td>Windows 10 / 11 (64-bit)</td></tr>
-<tr><td>Package</td><td>Single compiled standalone executable (<code>voltrix_panel.exe</code>, built with Nuitka + PySide6) — no Python installation required</td></tr>
+<tr><td>Package</td><td>Single compiled standalone executable (<code>voltrix_panel.exe</code>, built with Nuitka + PySide6); no Python installation required</td></tr>
 <tr><td>Network</td><td>Internet access for Zerodha Kite and/or Delta Exchange India WebSocket &amp; REST feeds</td></tr>
 <tr><td>Credentials (Optional)</td><td>Delta Exchange runs with zero keys; Zerodha Kite creates a local <code>config.json</code> when you paste your enctoken or save Auto-TOTP settings (never share your personal <code>config.json</code>)</td></tr>
 <tr><td>Storage</td><td>Writable folder for the local <code>recordings/</code> SQLite WAL databases</td></tr>
@@ -300,7 +300,7 @@ description: Real-time CVD orderflow, Footprint, L2 Depth, and Black-76 straddle
       fitReadable();
     };
     im.src=el.src; im.alt=el.alt||"";
-    titleEl.textContent=(lbIdx+1)+" / "+gallery.length+" — "+(el.alt||"Screenshot");
+    titleEl.textContent=(lbIdx+1)+" / "+gallery.length+" - "+(el.alt||"Screenshot");
     lb.classList.add("on");
     document.body.style.overflow="hidden";
     if(im.complete && im.naturalWidth){ natW=im.naturalWidth; fitReadable(); }

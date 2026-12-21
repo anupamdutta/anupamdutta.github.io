@@ -37,7 +37,7 @@ permalink: /about/
 <div class="ab">
 
 <div class="hero">
-  <p class="lead">I am <strong>Anupam Dutta</strong>. This is not a blog — it is a Quant Research Lab.</p>
+  <p class="lead">I am <strong>Anupam Dutta</strong>. This is not a blog, it is a Quant Research Lab.</p>
   <p>Trading is not just what I do. It is how I think.</p>
   <p>I didn't start in the markets. For over a decade I worked as a mechanical engineer at multinational companies, solving technical problems and managing complex systems. But I wanted something different: the ability to make decisions and live with their outcomes.</p>
   <p>In April 2019, I committed fully to the Indian equity index options market, with Nifty50 as my primary arena.</p>
@@ -86,9 +86,9 @@ permalink: /about/
 <h2>Who It Is For</h2>
 <p>The tools are intended for advanced option traders, orderflow specialists, quantitative researchers and derivatives professionals. To make practical use of the outputs, users should have a sound understanding of:</p>
 <ul class="pl">
-  <li><strong>Orderflow &amp; Cumulative Volume Delta (CVD)</strong> — aggressive buying vs. selling pressure, delta divergence, absorption and trapped-trader dynamics</li>
-  <li><strong>Footprint Charts &amp; L2 Depth</strong> — bid/ask imbalances (3× stacked), point-of-control (POC) shifts, iceberg walls and tape reading</li>
-  <li><strong>Market Profile &amp; Volume Profile</strong> — auction market theory, value areas, high/low volume nodes and intraday acceptance vs. rejection</li>
+  <li><strong>Orderflow &amp; Cumulative Volume Delta (CVD):</strong> aggressive buying vs. selling pressure, delta divergence, absorption and trapped-trader dynamics</li>
+  <li><strong>Footprint Charts &amp; L2 Depth:</strong> bid/ask imbalances (3× stacked), point-of-control (POC) shifts, iceberg walls and tape reading</li>
+  <li><strong>Market Profile &amp; Volume Profile:</strong> auction market theory, value areas, high/low volume nodes and intraday acceptance vs. rejection</li>
   <li>Black-76 / Black-Scholes option pricing</li>
   <li>Synthetic Futures and Put-Call Parity dynamics</li>
   <li>Implied Volatility skew and smile structure</li>
