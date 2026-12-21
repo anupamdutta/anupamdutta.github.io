@@ -16,9 +16,9 @@
 
       <div class="trigger">
 
-        <!-- BLACK65 -->
-        <a class="page-link" href="https://sites.google.com/view/theblack65/" target="_blank" rel="noopener noreferrer">
-          Black65
+        <!-- ABOUT -->
+        <a class="page-link {% if page.url == '/about/' %}active{% endif %}" href="/about/">
+          About
         </a>
 
         <!-- PRODUCTS -->
@@ -44,15 +44,13 @@
           </div>
         </div>
 
-        <!-- ABOUT -->
-        <a class="page-link {% if page.url == '/about/' %}active{% endif %}" href="/about/">
-          About
-        </a>
-
         <!-- FREE TOOLS -->
         <div class="nav-group">
           <a class="page-link nav-label">Free Tools ▾</a>
           <div class="nav-dropdown">
+            <a href="https://sites.google.com/view/theblack65/" target="_blank" rel="noopener noreferrer">
+              Black65
+            </a>
             <a class="{% if page.url == '/iv-finder/' %}active{% endif %}" href="/iv-finder/">
               IV Finder
             </a>
