@@ -56,7 +56,7 @@ description: Real-time CVD orderflow and Black-76 straddle analytics for Zerodha
     <span class="badge b3">CVD Intelligence &amp; Straddle Desk</span>
     <span class="badge b4">Windows 10 / 11 (64-bit)</span>
   </div>
-  <p><strong>Voltrix Tick Decoder Lite :: Unified Suite</strong> brings Indian equities/commodities and crypto options orderflow into a single standalone Windows desktop terminal. Controlled by a unified <strong>PyQt6 Command Center</strong>, it launches two isolated high-speed worker engines — <strong>Zerodha Kite (Port 5057)</strong> for <code>NIFTY</code>, <code>SENSEX</code>, <code>CRUDEOIL</code> and <code>NATURALGAS</code>, and <strong>Delta Exchange India (Port 5058)</strong> for <code>BTC</code> and <code>ETH</code> perpetuals and daily 12:00 UTC options.</p>
+  <p><strong>Voltrix Tick Decoder Lite :: Unified Suite</strong> brings Indian equities/commodities and crypto options orderflow into a single standalone Windows desktop terminal. Controlled by a unified <strong>PySide6 Command Center</strong>, it launches two isolated high-speed worker engines — <strong>Zerodha Kite (Port 5057)</strong> for <code>NIFTY</code>, <code>SENSEX</code>, <code>CRUDEOIL</code> and <code>NATURALGAS</code>, and <strong>Delta Exchange India (Port 5058)</strong> for <code>BTC</code> and <code>ETH</code> perpetuals and daily 12:00 UTC options.</p>
   <div class="cta">
     <a class="btn btn-p" href="https://drive.google.com/file/d/1pukxy4KchoygDPYv_XzW0EDNdSygyHlg/view?usp=sharing" target="_blank" rel="noopener noreferrer">⬇ Download Voltrix Unified Suite (.exe)</a>
     <a class="btn btn-s" href="#preview">Live Screenshots ↓</a>
@@ -67,7 +67,7 @@ description: Real-time CVD orderflow and Black-76 straddle analytics for Zerodha
 <h2 id="preview">Unified Control Panel</h2>
 <div class="shot">
   <img src="/assets/voltrix-unified-panel.png" alt="Voltrix Systems Unified Tick Decoder Suite Control Panel running Zerodha Kite on port 5057 and Delta Exchange on port 5058" />
-  <p>One-click PyQt6 launcher managing isolated PIDs, dedicated log tabs, automatic session resume, and a shared local <code>recordings/</code> directory for both Zerodha Kite (<code>5057</code>) and Delta Exchange India (<code>5058</code>).</p>
+  <p>One-click PySide6 launcher managing isolated PIDs, dedicated log tabs, automatic session resume, and a shared local <code>recordings/</code> directory for both Zerodha Kite (<code>5057</code>) and Delta Exchange India (<code>5058</code>).</p>
 </div>
 
 <h2>Core Capabilities</h2>
