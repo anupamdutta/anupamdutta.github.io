@@ -2,14 +2,15 @@
 layout: page
 title: Voltrix Tick Decoder Lite - Unified Suite
 permalink: /voltrix-tick-decoder-lite/
-image: /assets/voltrix-kite-1.png
+image: /assets/voltrix_hero.png
 description: Real-time CVD orderflow, Footprint, L2 Depth, and Black-76 straddle analytics for Zerodha Kite (primary, 227+ NFO/BFO/MCX scripts) and Delta Exchange India in one Windows desktop suite.
 ---
 
 <style>
 .vx{--bd:rgba(148,163,184,.22);--ac:#38bdf8;--tx:#cbd5e1;--mu:#94a3b8;color:var(--tx);line-height:1.65}
 .vx *{box-sizing:border-box}
-.vx .hero{padding:28px;border:1px solid rgba(56,189,248,.32);border-radius:12px;background:linear-gradient(135deg,rgba(56,189,248,.09),rgba(15,23,42,.88));margin-bottom:12px}
+.vx .hero{padding:24px 28px 28px;border:1px solid rgba(56,189,248,.32);border-radius:12px;background:linear-gradient(135deg,rgba(56,189,248,.09),rgba(15,23,42,.88));margin-bottom:12px}
+.vx .hero-img{width:100%;max-height:360px;object-fit:cover;object-position:center;border-radius:9px;border:1px solid rgba(56,189,248,.28);margin-bottom:18px;display:block;box-shadow:0 8px 28px rgba(2,6,23,.5)}
 .vx .badges{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
 .vx .badge{font:600 11px/1 ui-monospace,Consolas,monospace;letter-spacing:.06em;padding:6px 11px;border-radius:999px;border:1px solid;text-transform:uppercase}
 .vx .b1{color:#38bdf8;border-color:#38bdf8;background:rgba(56,189,248,.12)}
@@ -86,6 +87,7 @@ description: Real-time CVD orderflow, Footprint, L2 Depth, and Black-76 straddle
 <div class="vx">
 
 <div class="hero">
+  <img class="hero-img" src="/assets/voltrix_hero.png" alt="Voltrix Tick Decoder Lite — Complete CVD Intelligence &amp; Orderflow Suite" />
   <div class="badges">
     <span class="badge b1">Primary · Zerodha Kite · 227+ NFO / BFO / MCX</span>
     <span class="badge b2">Secondary · Delta Exchange India · BTC / ETH</span>
