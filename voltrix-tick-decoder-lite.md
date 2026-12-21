@@ -76,9 +76,20 @@ description: Real-time CVD orderflow, Footprint, L2 Depth, and Black-76 straddle
 .vx .vx-thumb img{width:100%;height:58px;object-fit:cover;display:block}
 
 .vx .note{margin-top:32px;padding:14px 18px;border-left:3px solid #f59e0b;background:rgba(245,158,11,.07);border-radius:0 8px 8px 0;font-size:13px;color:var(--mu)}
-#vx-lb{position:fixed;inset:0;z-index:99999;background:rgba(2,6,23,.92);display:none;align-items:center;justify-content:center;padding:24px;cursor:zoom-out}
-#vx-lb.on{display:flex}#vx-lb img{width:85vw;max-width:85vw;max-height:85vh;object-fit:contain;border-radius:8px;box-shadow:0 10px 50px rgba(0,0,0,.7);border:1px solid rgba(148,163,184,.3)}
-#vx-lb b{position:absolute;top:14px;right:22px;color:#fff;font:400 34px/1 sans-serif}
+#vx-lb{position:fixed;inset:0;z-index:99999;background:rgba(2,6,23,.95);display:none;flex-direction:column}
+#vx-lb.on{display:flex}
+.vx-lb-bar{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 16px;background:rgba(15,23,42,.95);border-bottom:1px solid rgba(148,163,184,.25);flex-wrap:wrap;z-index:2;flex-shrink:0}
+.vx-lb-title{font:600 12.5px ui-monospace,Consolas,monospace;color:#cbd5e1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:48vw}
+.vx-lb-ctrls{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.vx-lb-btn{border:1px solid rgba(148,163,184,.35);background:rgba(30,41,59,.9);color:#f8fafc;border-radius:6px;padding:6px 11px;font:700 12px/1 ui-monospace,Consolas,monospace;cursor:pointer;transition:border-color .15s,background .15s}
+.vx-lb-btn:hover{border-color:#38bdf8;background:rgba(56,189,248,.18)}
+.vx-lb-btn.close{border-color:rgba(239,68,68,.55);color:#fca5a5}
+.vx-lb-btn.close:hover{background:rgba(239,68,68,.22);border-color:#ef4444}
+#vx-lb-pct{min-width:52px;text-align:center;font:700 12px ui-monospace,Consolas,monospace;color:#7dd3fc}
+.vx-lb-stage{flex:1;overflow:auto;display:flex;align-items:flex-start;justify-content:center;padding:18px;cursor:grab;position:relative;-webkit-overflow-scrolling:touch}
+.vx-lb-stage.dragging{cursor:grabbing;user-select:none}
+#vx-lb-img{display:block;max-width:none;height:auto;border-radius:6px;border:1px solid rgba(148,163,184,.3);box-shadow:0 14px 48px rgba(0,0,0,.75);transform-origin:top center;transition:width .12s ease}
+.vx-lb-hint{padding:6px 16px;text-align:center;font:500 11px ui-monospace,Consolas,monospace;color:#64748b;background:rgba(7,11,20,.9);border-top:1px solid rgba(148,163,184,.14);flex-shrink:0}
 
 @media (max-width:640px){
   .vx .vx-thumb img{height:38px}
@@ -204,7 +215,25 @@ description: Real-time CVD orderflow, Footprint, L2 Depth, and Black-76 straddle
 
 </div>
 
-<div id="vx-lb" role="dialog" aria-label="Enlarged screenshot"><b>&times;</b><img alt=""></div>
+<div id="vx-lb" role="dialog" aria-modal="true" aria-label="Enlarged screenshot viewer">
+  <div class="vx-lb-bar">
+    <span class="vx-lb-title" id="vx-lb-title">Screenshot Viewer</span>
+    <div class="vx-lb-ctrls">
+      <button class="vx-lb-btn" type="button" id="vx-lb-prev" title="Previous (Left Arrow)">&#8249; Prev</button>
+      <button class="vx-lb-btn" type="button" id="vx-lb-next" title="Next (Right Arrow)">Next &#8250;</button>
+      <button class="vx-lb-btn" type="button" id="vx-lb-out" title="Zoom Out (-)">&minus;</button>
+      <span id="vx-lb-pct">100%</span>
+      <button class="vx-lb-btn" type="button" id="vx-lb-in" title="Zoom In (+)">+</button>
+      <button class="vx-lb-btn" type="button" id="vx-lb-fit" title="Fit Width">Fit</button>
+      <button class="vx-lb-btn" type="button" id="vx-lb-orig" title="100% Native Readable Size">1:1</button>
+      <button class="vx-lb-btn close" type="button" id="vx-lb-close" title="Close (Esc)">&times; Close</button>
+    </div>
+  </div>
+  <div class="vx-lb-stage" id="vx-lb-stage">
+    <img id="vx-lb-img" alt="">
+  </div>
+  <div class="vx-lb-hint">Scroll to pan · Ctrl+Wheel or +/− to zoom · Double-click to toggle 1:1 / Fit · ←/→ switch · Esc to close</div>
+</div>
 <script>
 (function(){
   var slides=document.querySelectorAll("#vx-slider .vx-slide"),
@@ -232,17 +261,115 @@ description: Real-time CVD orderflow, Footprint, L2 Depth, and Black-76 straddle
     slider.addEventListener("mouseenter",stop);
     slider.addEventListener("mouseleave",start);
     slider.addEventListener("keydown",function(e){
+      if(lb.classList.contains("on")) return;
       if(e.key==="ArrowLeft") show(idx-1);
       else if(e.key==="ArrowRight") show(idx+1);
     });
     start();
   }
-  var lb=document.getElementById("vx-lb"),im=lb.querySelector("img");
-  document.querySelectorAll(".vx .shot img, #vx-slider .vx-slide img").forEach(function(i){
-    i.title="Click to enlarge";
-    i.addEventListener("click",function(){im.src=i.src;im.alt=i.alt;lb.classList.add("on");});
+
+  /* Enhanced Human-Readable Zoom Lightbox */
+  var lb=document.getElementById("vx-lb"),
+      stage=document.getElementById("vx-lb-stage"),
+      im=document.getElementById("vx-lb-img"),
+      titleEl=document.getElementById("vx-lb-title"),
+      pctEl=document.getElementById("vx-lb-pct"),
+      btnPrev=document.getElementById("vx-lb-prev"),
+      btnNext=document.getElementById("vx-lb-next"),
+      gallery=[].slice.call(document.querySelectorAll(".vx .shot img, #vx-slider .vx-slide img")),
+      lbIdx=0, scale=1, natW=1200;
+
+  function applyScale(s){
+    scale=Math.max(0.4,Math.min(3.0,Math.round(s*100)/100));
+    im.style.width=Math.round(natW*scale)+"px";
+    pctEl.textContent=Math.round(scale*100)+"%";
+  }
+  function fitReadable(){
+    var avail=Math.max(320,stage.clientWidth-40);
+    /* Open at comfortable readable width (~95% viewport width up to native size) */
+    var fit=avail/Math.max(1,natW);
+    applyScale(Math.min(1,Math.max(0.65,fit)));
+    stage.scrollTop=0; stage.scrollLeft=0;
+  }
+  function openAt(i){
+    lbIdx=(i+gallery.length)%gallery.length;
+    var el=gallery[lbIdx];
+    stop();
+    im.onload=function(){
+      natW=im.naturalWidth||1200;
+      fitReadable();
+    };
+    im.src=el.src; im.alt=el.alt||"";
+    titleEl.textContent=(lbIdx+1)+" / "+gallery.length+" — "+(el.alt||"Screenshot");
+    lb.classList.add("on");
+    document.body.style.overflow="hidden";
+    if(im.complete && im.naturalWidth){ natW=im.naturalWidth; fitReadable(); }
+    btnPrev.style.display=gallery.length>1?"":"none";
+    btnNext.style.display=gallery.length>1?"":"none";
+  }
+  function closeLb(){
+    lb.classList.remove("on");
+    document.body.style.overflow="";
+    start();
+  }
+
+  gallery.forEach(function(el,i){
+    el.title="Click to enlarge & zoom";
+    el.addEventListener("click",function(e){e.stopPropagation();openAt(i);});
   });
-  lb.addEventListener("click",function(){lb.classList.remove("on");});
-  document.addEventListener("keydown",function(e){if(e.key==="Escape")lb.classList.remove("on");});
+
+  btnPrev.addEventListener("click",function(){openAt(lbIdx-1);});
+  btnNext.addEventListener("click",function(){openAt(lbIdx+1);});
+  document.getElementById("vx-lb-in").addEventListener("click",function(){applyScale(scale+0.25);});
+  document.getElementById("vx-lb-out").addEventListener("click",function(){applyScale(scale-0.25);});
+  document.getElementById("vx-lb-fit").addEventListener("click",fitReadable);
+  document.getElementById("vx-lb-orig").addEventListener("click",function(){applyScale(1);});
+  document.getElementById("vx-lb-close").addEventListener("click",closeLb);
+
+  /* Click backdrop (not image) closes */
+  stage.addEventListener("click",function(e){ if(e.target===stage && !moved) closeLb(); });
+
+  /* Double-click toggles Fit <-> 100% native size */
+  im.addEventListener("dblclick",function(e){
+    e.stopPropagation();
+    if(scale < 0.98) applyScale(1);
+    else fitReadable();
+  });
+
+  /* Ctrl/Meta + Wheel zoom */
+  stage.addEventListener("wheel",function(e){
+    if(e.ctrlKey || e.metaKey){
+      e.preventDefault();
+      applyScale(scale + (e.deltaY < 0 ? 0.18 : -0.18));
+    }
+  },{passive:false});
+
+  /* Drag-to-pan when zoomed */
+  var dragging=false,moved=false,sx=0,sy=0,sl=0,st=0;
+  stage.addEventListener("mousedown",function(e){
+    if(e.button!==0) return;
+    dragging=true; moved=false; sx=e.clientX; sy=e.clientY; sl=stage.scrollLeft; st=stage.scrollTop;
+    stage.classList.add("dragging");
+  });
+  window.addEventListener("mousemove",function(e){
+    if(!dragging) return;
+    var dx=e.clientX-sx, dy=e.clientY-sy;
+    if(Math.abs(dx)>4 || Math.abs(dy)>4) moved=true;
+    stage.scrollLeft=sl-dx; stage.scrollTop=st-dy;
+  });
+  window.addEventListener("mouseup",function(){
+    dragging=false; stage.classList.remove("dragging");
+  });
+
+  document.addEventListener("keydown",function(e){
+    if(!lb.classList.contains("on")) return;
+    if(e.key==="Escape") closeLb();
+    else if(e.key==="ArrowLeft") openAt(lbIdx-1);
+    else if(e.key==="ArrowRight") openAt(lbIdx+1);
+    else if(e.key==="+" || e.key==="=") applyScale(scale+0.25);
+    else if(e.key==="-" || e.key==="_") applyScale(scale-0.25);
+    else if(e.key==="0") fitReadable();
+    else if(e.key==="1") applyScale(1);
+  });
 })();
 </script>
